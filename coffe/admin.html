@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admin panel</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <div class="">
+        <div class="flex">
+            <div class="border-2 w-100 h-screen ">
+                <div class="space-y-4 mt-10 ml-20">
+                    <div>
+                        <button class="px-4 py-2 bg-blue-600 text-white w-50">Orders</button>
+                    </div>
+                    <div>
+                        <button class="px-4 py-2 bg-green-600 text-white w-50">Product</button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="border-2 h-10 w-300 flex justify-between items-center">
+                <h1 class="text-2xl">Our product</h1>
+                <button class="px-4 py-2 bg-blue-600"><a href="./index.html">Qoshish</a></button>
+            </div>
+        </div>
+
+        <div class="flex justify-between w-300 ml-80 relative bottom-170">
+
+            <div class="border-2 ml-50">
+
+                <table class="border border-gray-400 w-full border-collapse">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="border border-gray-400 px-4 py-2">id</th>
+                            <th class="border border-gray-400 px-4 py-2">img</th>
+                            <th class="border border-gray-400 px-4 py-2">Name</th>
+                            <th class="border border-gray-400 px-4 py-2">Price</th>
+                            <th class="border border-gray-400 px-4 py-2">actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="product-table">
+                      
+                    </tbody>
+                </table>
+
+
+            </div>
+
+            <div class="border-2 w-[300px] h-[350px] p-4 rounded-xl shadow-md bg-white flex flex-col gap-3 self-start">
+
+                <input id="cofe-name" type="text" placeholder="Product name"
+                    class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500 w-full">
+
+                <input id="cofe-descrption" type="text" placeholder="description"
+                    class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500 w-full">
+
+                <input id="cofe-price" type="number" placeholder="Product price"
+                    class="border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-500 w-full">
+<select id="cofe-select" class="border-2 my-6 px-2 w-full p-2 rounded-lg">
+</select>
+
+
+                <button onclick="hendlesavecofe()" class="px-4 py-2 bg-blue-600 text-white">saqlash</button>
+
+            </div>
+
+
+
+        </div>
+
+    </div>
+
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
+
+
+
+
